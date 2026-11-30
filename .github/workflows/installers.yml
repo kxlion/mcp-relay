@@ -1,15 +1,13 @@
 # One-line installers against PyPI: run scripts/install.sh and
 # scripts/install.ps1 as a user would, without MCP_RELAY_PROJECT_ROOT, and
-# check that they install the expected release from PyPI. Runs weekly on
-# main (latest release), after each PyPI release (that version), or manually.
+# check that they install the expected release from PyPI. Runs after each
+# PyPI release (that version) or manually (given release, or latest).
 # CI covers the installers against the checkout; this covers the PyPI path.
 #
 # Third-party actions are pinned to full commit SHAs (version in comment).
 name: Installers
 
 on:
-  schedule:
-    - cron: "17 6 * * 1"
   workflow_dispatch:
     inputs:
       version:
