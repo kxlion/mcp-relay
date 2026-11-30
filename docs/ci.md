@@ -203,7 +203,6 @@ Each job passes when the installer reports the expected version as installed.
 
 | Trigger | Installs | Expected version |
 |---|---|---|
-| Weekly schedule | Latest release | The latest version on PyPI |
 | After a PyPI release | `MCP_RELAY_VERSION=<version>` | That release |
 | Manual (`gh workflow run installers.yml [-f version=<version>]`) | The given release, or the latest | That release, or the latest on PyPI |
 
